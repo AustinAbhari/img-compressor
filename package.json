@@ -1,0 +1,12 @@
+{
+	"name": "sharp-compress",
+	"version": "1.0.0",
+	"main": "index.js",
+	"license": "MIT",
+	"dependencies": {
+		"fs": "^0.0.1-security",
+		"os": "^0.1.2",
+		"path": "^0.12.7",
+		"sharp": "^0.33.5"
+	}
+}
